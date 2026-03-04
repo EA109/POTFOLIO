@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio showcasing creative work and expertise">
+    <title>Your Name Here - Professional Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ===================================
+         HEADER & NAVIGATION
+         =================================== -->
+    <header class="header">
+        <nav class="navbar">
+            <!-- CUSTOMIZE: Change logo text or add your initials -->
+            <div class="logo">
+                <a href="#home">YN</a>
+            </div>
+
+            <!-- CUSTOMIZE: Add or remove navigation links as needed -->
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Mobile hamburger menu -->
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+
+        <!-- ===================================
+             HERO SECTION
+             CUSTOMIZE: Update headline, subtitle, and description
+             =================================== -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title">Your Name Here</h1>
+                <p class="hero-subtitle">Creative Professional & Designer</p>
+                <p class="hero-description">Crafting elegant digital experiences with modern technologies and innovative solutions</p>
+                <button class="cta-button" onclick="document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' })">
+                    Explore My Work
+                </button>
+            </div>
+            <!-- Animated decoration element -->
+            <div class="hero-decoration"></div>
+        </section>
+    </header>
+
+    <!-- ===================================
+         ABOUT SECTION
+         CUSTOMIZE: Add your professional bio and experience
+         =================================== -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">Passionate about creating meaningful digital solutions</p>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Welcome! I'm a dedicated professional with a passion for creating beautiful, functional digital experiences. 
+                        With expertise in design, development, and strategy, I help businesses and individuals bring their vision to life.
+                    </p>
+                    <p>
+                        My approach combines creativity with technical precision, ensuring every project not only looks amazing but 
+                        also performs exceptionally well. I believe in understanding the core needs of each project and delivering 
+                        solutions that exceed expectations.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <!-- CUSTOMIZE: Replace with actual image or use image tag -->
+                        <span>Your Photo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================
+         SKILLS & TECHNOLOGIES SECTION
+         CUSTOMIZE: Add your relevant skills
+         =================================== -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <p class="section-subtitle">Tools and technologies I work with</p>
+
+            <div class="skills-grid">
+                <!-- CUSTOMIZE: Add or remove skill categories -->
+                <div class="skill-category">
+                    <h3>Design</h3>
+                    <ul class="skill-list">
+                        <li>UI/UX Design</li>
+                        <li>Figma</li>
+                        <li>Adobe Creative Suite</li>
+                        <li>Prototyping</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Development</h3>
+                    <ul class="skill-list">
+                        <li>HTML & CSS</li>
+                        <li>JavaScript</li>
+                        <li>Responsive Design</li>
+                        <li>Web Performance</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools & Platforms</h3>
+                    <ul class="skill-list">
+                        <li>Git & GitHub</li>
+                        <li>Webpack</li>
+                        <li>VS Code</li>
+                        <li>DevTools</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Other</h3>
+                    <ul class="skill-list">
+                        <li>Project Management</li>
+                        <li>Team Collaboration</li>
+                        <li>Problem Solving</li>
+                        <li>Communication</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================
+         PORTFOLIO SECTION
+         CUSTOMIZE: Update project information and images
+         =================================== -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">A selection of recent work across various industries and disciplines</p>
+
+            <!-- CUSTOMIZE: Add or remove filter categories as needed -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="development">Development</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <!-- CUSTOMIZE: Update project details, images, and categories -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="development">
+                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <div class="project-overlay">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Modern e-commerce solution with payment integration and real-time inventory management</p>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p class="project-category">Development</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="design">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <div class="project-overlay">
+                        <h3>Mobile App Design</h3>
+                        <p>User-centric mobile application with intuitive interface and seamless user experience</p>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                    <div class="project-content">
+                        <h3>Mobile App Design</h3>
+                        <p class="project-category">Design</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="branding">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <div class="project-overlay">
+                        <h3>Brand Identity System</h3>
+                        <p>Complete visual identity including logo, typography, color palette, and guidelines</p>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                    <div class="project-content">
+                        <h3>Brand Identity System</h3>
+                        <p class="project-category">Branding</p>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="development">
+                    <div class="project-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    <div class="project-overlay">
+                        <h3>Analytics Dashboard</h3>
+                        <p>Data visualization dashboard with interactive charts and real-time analytics</p>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                    <div class="project-content">
+                        <h3>Analytics Dashboard</h3>
+                        <p class="project-category">Development</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================
+         TESTIMONIALS SECTION
+         CUSTOMIZE: Add or remove client testimonials
+         =================================== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Clients Say</h2>
+            <p class="section-subtitle">Feedback from satisfied clients and partners</p>
+
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Outstanding work! The attention to detail and creativity brought our vision to life perfectly. 
+                        Highly recommended for anyone looking for professional results."
+                    </p>
+                    <div class="testimonial-author">
+                        <h4>John Smith</h4>
+                        <p>CEO, Tech Startup</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Working with this team was a game-changer. Their expertise and communication made the entire 
+                        process smooth and enjoyable. Exceeded all expectations!"
+                    </p>
+                    <div class="testimonial-author">
+                        <h4>Sarah Johnson</h4>
+                        <p>Marketing Director, Digital Agency</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Professional, responsive, and incredibly talented. The final product was exactly what we 
+                        needed and delivered on time. Will definitely work together again!"
+                    </p>
+                    <div class="testimonial-author">
+                        <h4>Michael Chen</h4>
+                        <p>Founder, E-Commerce Brand</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================
+         CONTACT SECTION
+         CUSTOMIZE: Update contact information and form
+         =================================== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-subtitle">Interested in working together? Get in touch below</p>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <!-- CUSTOMIZE: Update with your contact details -->
+                    <div class="info-item">
+                        <span class="info-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:email@example.com">email@example.com</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📱</span>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+1234567890">+1 (234) 567-8900</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Your City, Country</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================
+         FOOTER
+         CUSTOMIZE: Update footer information and social links
+         =================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- CUSTOMIZE: Your name and description -->
+                <div class="footer-section">
+                    <h4>Your Name</h4>
+                    <p>Professional portfolio showcasing creative work and expertise across design, development, and innovation</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- CUSTOMIZE: Add your social media links -->
+                <div class="footer-section">
+                    <h4>Follow</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="LinkedIn">in</a>
+                        <a href="#" class="social-link" title="Twitter">tw</a>
+                        <a href="#" class="social-link" title="GitHub">gh</a>
+                        <a href="#" class="social-link" title="Instagram">ig</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Your Name. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
